@@ -70,9 +70,9 @@ tools for supporting breast cancer diagnosis and classification tasks.
 DS471-Breast-Cancer-Classification/
 │
 ├── Data.csv
-├── DS471_Project.ipynb
-├── DS471_Project_Report.docx
-├── DS471_Project_Report.pdf
+├── Python Code.py
+├── DS471 ML Project - Final.docx
+├── DS471 ML Project - Final.pdf
 ├── model_comparison.csv
 │
 ├── images/
